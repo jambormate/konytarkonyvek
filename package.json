@@ -7,9 +7,12 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "jsonserver": "json-server public/konyvek.json"
   },
   "dependencies": {
+    "bootstrap": "^5.3.9",
+    "json-server": "^1.0.0-beta.15",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

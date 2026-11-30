@@ -1,0 +1,105 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Scarlet Letter",
+      "author": "Nathaniel Hawthorne",
+      "year": 1850,
+      "category": "Történelmi",
+      "isAvailable": true,
+      "rating": 6,
+      "coverColor": "#8B0000"
+    },
+    {
+      "id": "2",
+      "title": "The Casual Vacancy",
+      "author": "J.K. Rowling",
+      "year": 2012,
+      "category": "Krimi",
+      "isAvailable": true,
+      "rating": 6,
+      "coverColor": "#36454F"
+    },
+    {
+      "id": "3",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "year": 1937,
+      "category": "Fantasy",
+      "isAvailable": false,
+      "rating": 8,
+      "coverColor": "#654321"
+    },
+    {
+      "id": "4",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "year": 1965,
+      "category": "Sci-fi",
+      "isAvailable": true,
+      "rating": 8,
+      "coverColor": "#556B2F"
+    },
+    {
+      "id": "5",
+      "title": "Lady Chatterley's Lover",
+      "author": "D.H. Lawrence",
+      "year": 1928,
+      "category": "Történelmi",
+      "isAvailable": false,
+      "rating": 7,
+      "coverColor": "#8B4513"
+    },
+    {
+      "id": "6",
+      "title": "The Turn of the Screw",
+      "author": "Henry James",
+      "year": 1898,
+      "category": "Krimi",
+      "isAvailable": true,
+      "rating": 6,
+      "coverColor": "#191970"
+    },
+    {
+      "id": "7",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "year": 1960,
+      "category": "Történelmi",
+      "isAvailable": true,
+      "rating": 8,
+      "coverColor": "#708090"
+    },
+    {
+      "id": "8",
+      "title": "The House of the Seven Gables",
+      "author": "Nathaniel Hawthorne",
+      "year": 1851,
+      "category": "Fantasy",
+      "isAvailable": false,
+      "rating": 6,
+      "coverColor": "#654321"
+    },
+    {
+      "id": "9",
+      "title": "Miss Timmins' School for Girls",
+      "author": "Nayana Currimbhoy",
+      "year": 2011,
+      "category": "Krimi",
+      "isAvailable": true,
+      "rating": 6,
+      "coverColor": "#B8860B"
+    },
+    {
+      "id": "10",
+      "title": "1984",
+      "author": "George Orwell",
+      "year": 1949,
+      "category": "Sci-fi",
+      "isAvailable": false,
+      "rating": 9,
+      "coverColor": "#A0522D"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
